@@ -7,7 +7,7 @@ npm install --save @angular/material
     this.NPM_DEPENDENCIES = [
       ...this.NPM_DEPENDENCIES,
       /* Select a pre-built Material theme */
-         {src: '@angular/material/core/theming/prebuilt/indigo-pink.css', inject: true}
+         {src: '@angular/material/prebuilt-themes/indigo-pink.css', inject: true}
     ];
 ```
 #### 3. Add Material configuration to SystemJS in project.config.ts.
