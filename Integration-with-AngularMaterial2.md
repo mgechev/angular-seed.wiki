@@ -16,7 +16,8 @@ npm install --save @angular/material
      name:'@angular/material',
      path:'node_modules/@angular/material/bundles/material.umd.js',
      packageMeta:{
-       main: 'index.js',
+       //@michelcve: I believe the next line should be removed, can someone confirm this?
+       //main: 'index.js',
        defaultExtension: 'js'
      }
    });
