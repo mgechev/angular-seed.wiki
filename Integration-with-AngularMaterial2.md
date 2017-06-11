@@ -36,5 +36,6 @@ export class FooAppModule { }
 #### Example usage of a Material Component
 - Add `import { MdToolbarModule } from '@angular/material';` in `about.module.ts`
 - Add `MdToolbarModule` to NgModule imports in `about.module.ts`
-- Add `<md-toolbar color="primary">My App</md-toolbar>` in `about.html`
+- Add HTML element: `<md-toolbar color="primary">My App</md-toolbar>` in `about.html`
+- Fix tests: add `MaterialModule` to imports of `TestBed.configureTestingModule` in `about.component.spec.ts`
 
