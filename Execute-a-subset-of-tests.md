@@ -23,3 +23,24 @@ Prepend an **'f'** to each of the _it_() you wish to include. All other elements
       });
     }
 
+### Exclude a _describe_ (suite)
+
+Prepend an **'x'** to each of the _describe_() you wish to exclude.
+
+    export function main() {
+      xdescribe('my suite', () => {
+        beforeEach(() => {...});
+        it('my spec', () => {...});
+      });
+    }
+
+### Disable an _it_ (spec)
+
+Prepend an **'x'** to each of the _it_() you wish to exclude.
+
+    export function main() {
+      describe('my suite', () => {
+        beforeEach(() => {...});
+        xit('my spec', () => {...});
+      });
+    }
