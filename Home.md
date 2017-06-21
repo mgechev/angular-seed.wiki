@@ -33,6 +33,7 @@ Currently known issues are tracked in this article: [Known Issues](https://githu
 - [Add a Proxy to browsersync](https://github.com/mgechev/angular-seed/wiki/Add-a-Proxy-to-browsersync)
 - [Speed up the build on Windows](https://github.com/mgechev/angular-seed/wiki/Speed-up-the-build-on-Windows)
 - [Speeding the build up](https://github.com/mgechev/angular-seed/wiki/Speeding-the-build-up)
+- [Increase building speed of HTML and CSS (build.html_css) performance.](https://github.com/mgechev/angular-seed/wiki/Increase-building-speed-of-HTML-and-CSS-(build.html_css)-performance.)
 
 ## Managing dependencies
 
