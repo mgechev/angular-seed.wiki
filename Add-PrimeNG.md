@@ -43,6 +43,19 @@ PrimeNG is a collection of rich UI components for Angular 2. PrimeNG is a siblin
  }
  ...
  ```
+ Starting with `SystemJS` version `0.20.14` (or maybe even a bit earlier), using SYSTEM_CONFIG_DEV as shown above no longer works.  Instead, include the following in your `project.config.ts`:
+```
+let additionalPackages: ExtendPackages[] = [{
+   name: 'primeng',
+   path: 'node_modules/primeng',
+   packageMeta: {
+      defaultExtension: 'js'
+   }
+}];
+
+this.addPackagesBundles(additionalPackages);
+```
+ There is commented-out code snippet you can use as starting point.
 
 5. Ensure that images referenced by the PrimeNG theme CSS are copied to `dist/prod/css/images` by **production build**
 
