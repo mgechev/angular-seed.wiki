@@ -4,7 +4,7 @@ An example can be found [here](https://github.com/Karasuni/angular-seed/commit/9
 
 #### 1. Add the NPM packages.
 ```
-npm install --save @angular/material
+npm install --save @angular/material @angular/cdk
 ```
 #### 2. Add pre-built material theme to be injected/bundled in project.config.ts.
 ```
@@ -16,13 +16,21 @@ npm install --save @angular/material
 ```
 #### 3. Add Material configuration to SystemJS in project.config.ts.
 ```
-   this.addPackageBundles({
-     name:'@angular/material',
-     path:'node_modules/@angular/material/bundles/material.umd.js',
-     packageMeta:{
-       defaultExtension: 'js'
-     }
-   });
+    let additionalPackages: ExtendPackages[] = [
+      {
+        name:'@angular/material',
+        path:'node_modules/@angular/material/bundles/material.umd.js',
+        packageMeta:{
+          defaultExtension: 'js'
+        }
+      },
+      {
+        name: '@angular/cdk',
+        path: 'node_modules/@angular/cdk/bundles/cdk.umd.js'
+      }
+    ];
+
+    this.addPackagesBundles(additionalPackages);
 ```
 
 #### Example usage of a Material Component
