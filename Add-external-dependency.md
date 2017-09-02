@@ -11,14 +11,18 @@ In this example we'll show how you can add `angular2-jwt` to the `angular2-seed`
 2) In `tools/config/project.config.ts` add the following code in the constructor:
 
   ```ts
-  // Add packages (e.g. angular2-jwt)
-  let additionalPackages: ExtendPackages[] = [{
-    name: 'angular2-jwt',
-    // Path to the package's bundle
-    path: 'node_modules/angular2-jwt/angular2-jwt'
-  }];
+    // Add packages (e.g. angular2-jwt)
+    let additionalPackages: ExtendPackages[] = [{
+      name: 'angular2-jwt',
+      // Path to the package's bundle
+      path: 'node_modules/angular2-jwt',
+      packageMeta: {
+        defaultExtension: 'js'
+      }
 
-  this.addPackagesBundles(additionalPackages);
+    }];
+
+    this.addPackagesBundles(additionalPackages);
   ```
 
 3) Reference the dependency inside of any TypeScript file part of the project.
