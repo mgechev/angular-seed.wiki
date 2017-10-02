@@ -52,7 +52,7 @@ $ npm run i18n
   ```
    > NOTE: Errors may show when running the command. If the `messages.xlf` has been generated, the process was successful.
 
-  This will generate a `messages.xlf` at the root directory. Move this file to your `locale` folder (default folder is set to `src/client/assets/locale`. Copy it and rename it such as messages.fr.xlf for french, messages.de.xlf for german, etc.
+  This will generate a `messages.en.xlf` in the `dist/locale/` directory. Move this file to your `locale` folder (default folder is set to `src/client/assets/locale`. Copy it and rename it such as messages.fr.xlf for french, messages.de.xlf for german, etc.
 
    > By convention, we respect the ISO 3166-1 alpha-2 2 letter country code names.
 
