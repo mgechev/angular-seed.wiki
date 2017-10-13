@@ -6,7 +6,7 @@ WAR_DEST = `${this.DIST_DIR}/`;
 
 2) Install gulp-war and gulp-zip
 
-`npm install --save-dev gulp-war`
+`npm install --save-dev gulp-war`  
 `npm install --save-dev gulp-zip`
 
 3) Create a task `tools/tasks/project/build.war.ts`:
@@ -32,26 +32,26 @@ export = () => {
         .pipe(gulp.dest(WAR_DEST));
 };
 ```
-3) Define in project.tasks.json your new gulp task script `'build.war'` named e.g. `'build.prod.war'` and base it off of build.prod.
-`{`
-  `"build.prod.war": [`
-    `"initialize",`
-    `"check.tools",`
-    `"clean.prod",`
-    `"tslint",`
-    `"build.assets.prod",`
-    `"build.html_css",`
-    `"copy.prod",`
-    `"build.js.prod",`
-    `"build.bundles",`
-    `"build.bundles.app",`
-    `"minify.bundles",`
-    `"build.index.prod",`
-    `"sw.manifest.static",`
-    `"minify.index",`
-    `"build.war"`
-  `]`
-`}`
+3) Define in project.tasks.json your new gulp task script `'build.war'` named e.g. `'build.prod.war'` and base it off of build.prod.  
+`{`  
+  `"build.prod.war": [`  
+    `"initialize",`  
+    `"check.tools",`  
+    `"clean.prod",`  
+    `"tslint",`  
+    `"build.assets.prod",`  
+    `"build.html_css",`  
+    `"copy.prod",`  
+    `"build.js.prod",`  
+    `"build.bundles",`  
+    `"build.bundles.app",`  
+    `"minify.bundles",`  
+    `"build.index.prod",`  
+    `"sw.manifest.static",`  
+    `"minify.index",`  
+    `"build.war"`  
+  `]`  
+`}`  
 
 4) In package.json, add the new npm script command in scripts: 
 
