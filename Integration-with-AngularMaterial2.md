@@ -18,23 +18,144 @@ npm install --save @angular/material @angular/cdk
 ```
     let additionalPackages: ExtendPackages[] = [
       {
-        name:'@angular/material',
-        path:'node_modules/@angular/material/bundles/material.umd.js',
-        packageMeta:{
-          defaultExtension: 'js'
-        }
+        name: '@angular/material',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/core',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/toolbar',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/table',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/button',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/button-toggle',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/card',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/checkbox',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/sort',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/dialog',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/icon',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/snack-bar',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/expansion',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/grid-list',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/slider',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/tabs',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/form-field',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/list',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/menu',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/slide-toggle',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/tooltip',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/sidenav',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/progress-bar',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/progress-spinner',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/radio',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/select',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/stepper',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/datepicker',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/chips',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/autocomplete',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/paginator',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
+      },
+      {
+        name: '@angular/material/input',
+        path: 'node_modules/@angular/material/bundles/material.umd.js'
       },
       {
         name: '@angular/cdk',
         path: 'node_modules/@angular/cdk/bundles/cdk.umd.js'
       },
       {
-        name: '@angular/cdk/a11y',
-        path: 'node_modules/@angular/cdk/bundles/cdk-a11y.umd.js'
-      },
-      {
         name: '@angular/cdk/stepper',
         path: 'node_modules/@angular/cdk/bundles/cdk-stepper.umd.js'
+      },
+      {
+        name: '@angular/cdk/a11y',
+        path: 'node_modules/@angular/cdk/bundles/cdk-a11y.umd.js'
       },
       {
         name: '@angular/cdk/bidi',
