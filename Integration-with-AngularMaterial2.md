@@ -86,7 +86,7 @@ npm install --save @angular/material @angular/cdk
 ```
 
 #### Example usage of a Material Component
-- Add `import { MdToolbarModule } from '@angular/material';` in `about.module.ts`
+- Add `import { MatToolbarModule } from '@angular/material';` in `about.module.ts`
 - Add `MdToolbarModule` to NgModule imports in `about.module.ts`
 - Add HTML element: `<md-toolbar color="primary">My App</md-toolbar>` in `about.html`
 - Fix tests: add `MaterialModule` to imports of `TestBed.configureTestingModule` in `about.component.spec.ts`
