@@ -33,6 +33,10 @@ npm install --save @angular/material @angular/cdk
         path: 'node_modules/@angular/cdk/bundles/cdk-a11y.umd.js'
       },
       {
+        name: '@angular/cdk/stepper',
+        path: 'node_modules/@angular/cdk/bundles/cdk-stepper.umd.js'
+      },
+      {
         name: '@angular/cdk/bidi',
         path: 'node_modules/@angular/cdk/bundles/cdk-bidi.umd.js'
       },
