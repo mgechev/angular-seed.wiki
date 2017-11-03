@@ -17,13 +17,15 @@ In this example we'll show how you can add `angular2-jwt` to the `angular2-seed`
       // Path to the package's bundle
       path: 'node_modules/angular2-jwt',
       packageMeta: {
-        defaultExtension: 'js'
+        defaultExtension: 'js',
+        // main: 'dist/lib/index', possibly required for your package, see description below
       }
 
     }];
 
     this.addPackagesBundles(additionalPackages);
   ```
+Let's say you have a package `your-package` which has a `your-package/index.d.ts` importing and re-exporting some types, which are actually defined in `your-package/dist/lib/index.js`. Then `import abc from 'your-package'` must be resolved to `import abc from 'your-package/dist/lib/index.js'`. In such a case, **using the [main key](https://github.com/systemjs/systemjs/blob/master/docs/config-api.md#packages)** is required. Otherwise, you get strange syntax errors when using `gulp serve.dev` (and only in dev mode!) in the JS console because `node_modules/your-package` is fetched resulting in the server returning `index.html`, which obviously doesn't parse as JS.
 
 3) Reference the dependency inside of any TypeScript file part of the project.
 
