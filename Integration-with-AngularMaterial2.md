@@ -150,6 +150,14 @@ npm install --save @angular/material @angular/cdk
         path: 'node_modules/@angular/cdk/bundles/cdk.umd.js'
       },
       {
+        name: '@angular/cdk/accordion',
+        path: 'node_modules/@angular/cdk/bundles/cdk-accordion.umd.js'
+      },
+      {
+        name: '@angular/cdk/layout',
+        path: 'node_modules/@angular/cdk/bundles/cdk-layout.umd.js'
+      },
+      {
         name: '@angular/cdk/stepper',
         path: 'node_modules/@angular/cdk/bundles/cdk-stepper.umd.js'
       },
