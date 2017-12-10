@@ -45,7 +45,7 @@ PrimeNG is a collection of rich UI components for Angular 2. PrimeNG is a siblin
  ```
  Starting with `SystemJS` version `0.20.14` (or maybe even a bit earlier), using SYSTEM_CONFIG_DEV as shown above no longer works.  Instead, include the following in your `project.config.ts`:
 ```
-let additionalPackages: ExtendPackages[] = [{
+const additionalPackages: ExtendPackages[] = [{
    name: 'primeng',
    path: 'node_modules/primeng',
    packageMeta: {
