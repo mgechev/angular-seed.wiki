@@ -11,11 +11,11 @@ npm install --save @angular/material @angular/cdk
     this.NPM_DEPENDENCIES = [
       ...this.NPM_DEPENDENCIES,
       /* Select a pre-built Material theme */
-         {src: '@angular/material/prebuilt-themes/indigo-pink.css', inject: true}
+         {src: '@angular/material/prebuilt-themes/indigo-pink.css', inject: true},
       /* Polyfill for unsupported browsers */
          {src: 'web-animations-js/web-animations.min.js', inject: 'shims'},
       /* For some gestures */
-         {src: 'hammerjs/hammer.js', inject: 'libs'}
+         {src: 'hammerjs/hammer.js', inject: 'libs'},
     ];
 ```
 #### 3. Add Material configuration to SystemJS in `project.config.ts`.
