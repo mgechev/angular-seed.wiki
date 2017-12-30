@@ -4,7 +4,7 @@ An example can be found [here](https://github.com/Karasuni/angular-seed/commit/9
 
 #### 1. Add the NPM packages.
 ```
-npm install --save @angular/material @angular/cdk
+npm install --save @angular/material @angular/cdk web-animations-js hammerjs
 ```
 #### 2. Add pre-built material theme to be injected/bundled in project.config.ts.
 ```
