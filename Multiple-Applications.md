@@ -33,3 +33,21 @@ Angular Seed supports multiple applications with shared codebase! The default ap
 For the production build, **ONLY** the used by the app "todo" files will be included in the `app.js` bundle.
 
 **Note**: If you have to override SystemJS Builder's config in `project.config.ts` make sure that you declare paths for each project (for more information take a look at `tools/config/seed.config.ts`).
+
+If you're getting 404 error for shared modules make sure that you have all your shared projects in seed.config.ts like so:
+  ```shell
+packages: {
+    [this.BOOTSTRAP_DIR]: {
+        defaultExtension: 'js'
+    },
+    'app': {
+        defaultExtension: 'js'
+    },
+    'sharedCommons': {
+        defaultExtension: 'js'
+    },
+    'oneMoreSharedProject': {
+        defaultExtension: 'js'
+    }
+}
+  ```
