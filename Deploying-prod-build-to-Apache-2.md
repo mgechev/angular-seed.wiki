@@ -27,7 +27,7 @@ Restart the apache2 service after that
 service apache2 restart
 ```
 
-Also for the `rewrite` module to work, the apache configuration should have `AllowOverride all` enabled for the directory where the Angular2 app is served. In the default case this be done as following:
+Also for the `rewrite` module to work, the apache configuration should have `AllowOverride all` enabled for the directory where the Angular2 app is served. In the default case this can be done as follows:
 
 Open the file `/etc/apache2/sites-enabled/000-default.conf`
 Then add the following piece of code inside the `VirtualHost` block (assuming the Angular2 app is served from `/var/www/html`)
