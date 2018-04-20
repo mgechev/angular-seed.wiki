@@ -1,0 +1,1 @@
+[Described in ngx-bootstrap docs](https://github.com/valor-software/ngx-bootstrap/blob/development/docs/getting-started/angular-seed.md)
