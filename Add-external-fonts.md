@@ -1,24 +1,32 @@
-Adding fonts installed with package manager is quite often a task. For instance, using font-awesome or any other similar library is a typical task one will need.
+Adding custom fonts from npm packages is not supported by default. You may however create a custom task to do so, as follows.
 
-For this purpose, you can go through the following steps:
+### 1. Add two fields to ProjectConfig
 
-1. In `tools/config/project.config.ts`:
+**NB:** In the example below, the dest location is `${this.APP_DEST}/fonts` because this is where bootstrap expect them to be: `../fonts/`. You may need to adjust this relative location depending on how they are referred to in your css file(s).
 
   ```ts
+// file: tools/config/project.config.ts
 ...
 export class ProjectConfig extends SeedConfig {
     PROJECT_TASKS_DIR = join(process.cwd(), this.TOOLS_DIR, 'tasks', 'project');
 
+    // notice the values are declared as fields of the class, which is done outside of the constructor
     FONTS_DEST = `${this.APP_DEST}/fonts`;
     FONTS_SRC = [
         'node_modules/bootstrap/dist/fonts/**'
     ];
+
+    constructor() {
+      // [...]
+    }
 ...
   ```
 
-2. Create a file `tools/tasks/project/build.fonts.ts`:
+### 2. Create a custom task
 
   ```ts
+// create file: `tools/tasks/project/build.fonts.ts`
+
 import * as gulp from 'gulp';
 import Config from '../../config';
 
@@ -28,37 +36,23 @@ export = () => {
 };
   ```
 
-3. In `gulpfile.ts` (or in `seed.tasks.json` for newer versions of the Seed)
+### 3. Add this new task to your production build(s)
 
-  ```ts
-// Build dev.
-gulp.task('build.dev', done =>
-  runSequence('clean.dev',
-              'tslint',
-              'build.assets.dev',
-              'build.fonts',    // Added task;
-              'build.js.dev',
-              'build.index.dev',
-              done));
-// Build prod.
-gulp.task('build.prod', done =>
-  runSequence('clean.prod',
-              'tslint',
-              'build.assets.prod',
-              'build.fonts',    // Added task;
-              'build.html_css.prod',
-              'build.js.prod',
-              'build.bundles',
-              'build.bundles.app',
-              'build.index.prod',
-              done));
-// Build test.
-gulp.task('build.test', done =>
-  runSequence('clean.dev',
-              'tslint',
-              'build.assets.dev',
-              'build.fonts',    // Added task;
-              'build.js.test',
-              'build.index.dev',
-              done));
+Depending on which prod build you are using, add the task to any of the following:
+  - build.prod
+  - build.prod.aot
+  - build.prod.rollup.aot
+
+  ```javascript
+// file tools/config/seed.tasks.json
+
+  "build.prod": [
+    [...],
+    "build.assets.prod",
+    "build.fonts",  // <= insert after "build.assets.prod"
+    [...],
+  ],
+
+  // "build.prod.aot": [...]
+  // "build.prod.rollup.aot": [...]
   ```
