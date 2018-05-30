@@ -1,15 +1,15 @@
-1) Define a destination directory in `/tools/config/project.config.ts`
+1. Define a destination directory in `/tools/config/project.config.ts`
 
 ```ts
 WAR_DEST = `${this.DIST_DIR}/`;
 ```
 
-2) Install gulp-war and gulp-zip
+2. Install gulp-war and gulp-zip
 
 `npm install --save-dev gulp-war`  
 `npm install --save-dev gulp-zip`
 
-3) Create a task `tools/tasks/project/build.war.ts`:
+3. Create a task `tools/tasks/project/build.war.ts`:
 
 ```ts
 import * as gulp from 'gulp';
@@ -32,7 +32,7 @@ export = () => {
         .pipe(gulp.dest(WAR_DEST));
 };
 ```
-3) Define in project.tasks.json your new gulp task script `'build.war'` named e.g. `'build.prod.war'` and base it off of build.prod.  
+4. Define in project.tasks.json your new gulp task script `'build.war'` named e.g. `'build.prod.war'` and base it off of build.prod.  
 `{`  
   `"build.prod.war": [`  
     `"initialize",`  
@@ -53,7 +53,7 @@ export = () => {
   `]`  
 `}`  
 
-4) In package.json, add the new npm script command in scripts: 
+5. In package.json, add the new npm script command in scripts: 
 
 `"build.prod.war": "gulp build.prod.war --color --env-config prod --build-type prod",`
 
