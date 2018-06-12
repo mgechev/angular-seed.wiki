@@ -84,6 +84,14 @@ npm install --save @angular/material @angular/cdk web-animations-js hammerjs
       {
         name: '@angular/cdk/table',
         path: 'node_modules/@angular/cdk/bundles/cdk-table.umd.js'
+      },
+      {
+        name: '@angular/cdk/text-field',
+        path: 'node_modules/@angular/cdk/bundles/cdk-text-field.umd.js'
+      },
+      {
+        name: '@angular/cdk/tree',
+        path: 'node_modules/@angular/cdk/bundles/cdk-tree.umd.js'
       }
     ];
 
