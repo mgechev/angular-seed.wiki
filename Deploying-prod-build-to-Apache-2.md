@@ -2,7 +2,7 @@ So you would like to deploy your production build to an Apache2 server? You will
 * reloading pages, besides root, and 
 * deep linking 
 
-will cause 404 errors (unless you are using the [HashLocation strategy](https://angular.io/docs/ts/latest/guide/router.html#browser-url-styles)). The reason is that all Angular2 routes should be served via the `index.html` file.
+will cause 404 errors (unless you are using the [HashLocation strategy](https://angular.io/api/common/HashLocationStrategy)). The reason is that all Angular2 routes should be served via the `index.html` file.
 
 This can be achieved by adding a `.htaccess` file (in the same directory where the `index.html` resides) with the following contents.
 
