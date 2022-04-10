@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 Howdy! Welcome to the angular-seed project! You can enjoy its features:
 
 - Ready to go, statically typed build system using gulp for working with TypeScript
